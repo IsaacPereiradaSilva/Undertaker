@@ -47,7 +47,7 @@ body {
 }
 .sec-tracker {
     display: flex;
-    flex-direction: column;
+    flex-direction: center;
     gap: 100px;
     padding:100px 15px 50px 100px ;
     justify-content: center;
@@ -55,7 +55,6 @@ body {
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
-    align-items: center;
 }
 .sec-tracker a{
     text-decoration: none;
