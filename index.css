@@ -1,6 +1,7 @@
 *{
      margin: 0;
     padding: 0;
+}
 @media (prefers-color-scheme: dark) {
     body {
         background-color: rgba(0, 0, 0, 0.904);
@@ -10,11 +11,34 @@
 body {
     box-sizing: border-box;
     height: 100vh;
+    padding-bottom: 50px;
+    padding: 20px 40px;
 }
-.titulo-riot
+.titulo-riot-riot
 {
     color: #E30A03;
 }
-
+.sec-img-texto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
 }
-
+.img-valorant{
+    width: 300px;
+    height: 200px;  
+}
+.sec-textos{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-right: 100px;
+    padding-bottom: 15px;
+}
+.sec-tracker{
+    display: flex;
+    flex-direction: space-between;
+    gap: 150px;
+    padding-right: 100px;
+    justify-content: center;
+}
